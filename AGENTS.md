@@ -45,6 +45,7 @@ Instructions for AI agents (and people) who write in this repository. It is the 
 - Never promise dates. When a release ships a request, link the issue from the release notes and close it with a link to the release.
 - Keep the README's "What's next" list in step with the open `roadmap` issues.
 - Remove licence plates, addresses or photos of where people live from issues, and say why.
+- Questions, tips and photos go in **Discussions**; move an issue there when it is a question, not a request or a bug. New releases can be announced in the Announcements category with a link to the release.
 
 ## Credits that must stay
 

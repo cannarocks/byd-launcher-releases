@@ -3,3 +3,6 @@ contact_links:
   - name: Read the notes of the latest version
     url: https://github.com/cannarocks/byd-launcher-releases/releases/latest
     about: Check what's new before asking, it may already be there.
+  - name: Ask a question or share your setup
+    url: https://github.com/cannarocks/byd-launcher-releases/discussions
+    about: Questions, tips and photos of the launcher in your car go in Discussions.

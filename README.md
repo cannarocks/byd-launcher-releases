@@ -13,7 +13,7 @@ A native launcher for DiLink 3.0: your car, the map and your music on one clean 
 ![System](https://img.shields.io/badge/DiLink-3.0%20·%20Android%2010-7BD4D3?labelColor=171717)
 ![Interface](https://img.shields.io/badge/interface-Italian-7BD4D3?labelColor=171717)
 
-[**Download the latest version**](https://github.com/cannarocks/byd-launcher-releases/releases/latest) · [What's new](CHANGELOG.md) · [Install](#install)
+[**Download the latest version**](https://github.com/cannarocks/byd-launcher-releases/releases/latest) · [What's new](CHANGELOG.md) · [Install](#install) · [Community](https://github.com/cannarocks/byd-launcher-releases/discussions)
 
 </div>
 
@@ -95,7 +95,7 @@ Ideas on the way, and yours are welcome:
 - **The drive view, put to work**: consumption, trip progress and cruise in the space beside the car.
 - **Cannarocks Nav and the launcher together**: the next turn on the home, navigation settings in one place.
 
-[**Suggest a feature**](https://github.com/cannarocks/byd-launcher-releases/issues/new?template=feature_request.yml) · [Vote on the ideas](https://github.com/cannarocks/byd-launcher-releases/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature+request%22+sort%3Areactions-%2B1-desc) · [Report a problem](https://github.com/cannarocks/byd-launcher-releases/issues/new?template=bug_report.yml)
+[**Suggest a feature**](https://github.com/cannarocks/byd-launcher-releases/issues/new?template=feature_request.yml) · [Vote on the ideas](https://github.com/cannarocks/byd-launcher-releases/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature+request%22+sort%3Areactions-%2B1-desc) · [Report a problem](https://github.com/cannarocks/byd-launcher-releases/issues/new?template=bug_report.yml) · [Ask a question or share your setup](https://github.com/cannarocks/byd-launcher-releases/discussions)
 
 ## FAQ
 
