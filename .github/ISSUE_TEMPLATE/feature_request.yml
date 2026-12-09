@@ -1,0 +1,46 @@
+name: Feature request
+description: Suggest something you'd like the launcher to do.
+title: "[Idea] "
+labels: ["feature request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! One idea per request, please. Search the open requests first and give a 👍 to the ones you'd like too: the most voted come first.
+  - type: textarea
+    id: moment
+    attributes:
+      label: When would you use it?
+      description: The moment in the car where it would help (parked, driving, charging, at a red light…).
+      placeholder: When I'm charging and waiting in the car…
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: What should the launcher show or do. Sketches and photos of other cars are welcome.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Dashboard and car info
+        - Dock
+        - Navigation
+        - Media and radio
+        - Climate
+        - Trips
+        - Cameras
+        - Settings and updates
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Car and software version
+      description: Model and DiLink version, if you know them.
+      placeholder: Seal U DM-i, DiLink 3.0, launcher 0.9.17

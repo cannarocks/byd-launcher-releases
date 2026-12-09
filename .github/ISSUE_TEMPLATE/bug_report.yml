@@ -1,0 +1,34 @@
+name: Something doesn't work
+description: Tell us what went wrong in the car.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When does it happen?
+      description: Always, sometimes, only after the car wakes up, only while driving…
+  - type: input
+    id: version
+    attributes:
+      label: Launcher version
+      description: Settings → Info (*Impostazioni → Info*).
+      placeholder: 0.9.17
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Car and DiLink version
+      placeholder: Seal U DM-i, DiLink 3.0
+  - type: markdown
+    attributes:
+      value: |
+        Please don't post your licence plate, addresses or photos that show where you live.
