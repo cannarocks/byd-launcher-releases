@@ -57,6 +57,9 @@ Turn the indicator on and that side's camera appears, over any app. It only star
 ### ADAS alerts
 ICC on, ICC off, poor lane visibility, vehicle ahead moved off: the same messages as the instrument cluster, on the big screen too.
 
+### Around the car <sup>experimental</sup>
+The car ahead when adaptive cruise stops you in traffic, the blind spot glowing on the lanes beside you, the door opening warning and the parking sensors from above: only what the car actually senses, nothing invented.
+
 </td>
 </tr>
 </table>
@@ -69,7 +72,7 @@ ICC on, ICC off, poor lane visibility, vehicle ahead moved off: the same message
 
 - **Light.** It only redraws what changes and stops when there's nothing to do, so DiLink stays responsive.
 - **Stays your Home.** DiLink puts its stock home back every time the car wakes up: Cannarocks Launcher notices and takes its place again on its own.
-- **Updates from the car.** Settings → Info → Updates (*Impostazioni → Info → Aggiornamenti*). Nothing downloads until you tap (the car's data plan is small), and before installing the launcher checks that the file is intact and signed by the author.
+- **Updates from the car.** Settings → Info → Updates (*Impostazioni → Info → Aggiornamenti*). Nothing downloads until you tap (the car's data plan is small), and before installing the launcher checks that the file is intact and signed by the author. Want to try what's coming first? Turn on Receive beta versions (*Ricevi versioni beta*) on the same page.
 - **No account.** The launcher collects no data for itself. It only connects to the services it uses: the maps, Mapbox for search and routes (which receives your position to compute them and, under its own terms, anonymous usage data) and GitHub to check for updates.
 
 ## Install
